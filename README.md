@@ -1,7 +1,7 @@
 # Tutorial Install Cloud9 IDE - Step by Step
 
 
-tutorial lengkap [youtube](https://www.youtube.com/@escr1337)
+tutorial lengkap [youtube](https://youtu.be/YoCoJv7bF9I)
 
 Tutorial lengkap untuk menginstall Cloud9 IDE di VPS/VM Linux menggunakan Docker.
 

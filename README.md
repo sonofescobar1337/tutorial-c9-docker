@@ -112,10 +112,10 @@ sudo docker run hello-world
 
 ```bash
 # Download script langsung dari repository
-curl -O https://raw.githubusercontent.com/sonofescobar1337/tutorial-c9-docker//main/c9.sh
+curl -O https://raw.githubusercontent.com/sonofescobar1337/tutorial-c9-docker/main/c9.sh
 
 # Atau menggunakan wget
-wget https://raw.githubusercontent.com/sonofescobar1337/tutorial-c9-docker//main/c9.sh
+wget https://raw.githubusercontent.com/sonofescobar1337/tutorial-c9-docker/main/c9.sh
 
 # Berikan permission
 chmod +x c9.sh
